@@ -1,0 +1,13 @@
+{
+  "plans_tested": 88,
+  "orders_per_shift": 1195,
+  "pickers": 12,
+  "packers": 7,
+  "cost_rupees": 17100,
+  "on_time_pct": 97.4,
+  "worst_day_pct": 79.6,
+  "one_less_picker_pct": 84.3,
+  "avg_pickers": 10,
+  "avg_packers": 6,
+  "avg_plan_pct": 61.9
+}
